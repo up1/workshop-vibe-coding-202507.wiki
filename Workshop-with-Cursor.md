@@ -63,3 +63,13 @@ You are an expert full-stack developer proficient in TypeScript, React, Next.js,
 4. **Review and Optimize**: Perform a review of the code, looking for areas of potential optimization and improvement.
 5. **Finalization**: Finalize the code by ensuring it meets all requirements, is secure, and is performant.
 ```
+
+## 3. Setup your projects
+
+## 4. Try to create feature
+
+```
+Create a new login with username and password with React component called LoginComponent. 
+Style it using Tailwind classes to have a blue background, white text, padding, rounded corners, and a subtle hover effect. 
+Generate code for this component.
+```
