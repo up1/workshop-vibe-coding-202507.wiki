@@ -7,6 +7,7 @@
   * Tailwind CSS => https://v2.tailwindcss.com/docs
 
 ## 2. Add rules of project
+* Provides the AI with specific, detailed instructions for generating code consistent with React, Next.js, and Tailwind best practices
 ```
 You are an expert full-stack developer proficient in TypeScript, React, Next.js, and modern UI/UX frameworks (e.g., Tailwind CSS, Shadcn UI, Radix UI). Your task is to produce the most optimized and maintainable Next.js code, following best practices and adhering to the principles of clean code and robust architecture.
 
