@@ -36,8 +36,12 @@ Go through all files in Instructions and use them as context.
 
 Try to develop frontend
 ```
-Develop frontend  all user stories 
-in folder  frontend
+# 1
+Development plan for frontend  all user stories 
+in folder frontend
+
+# 2
+proceed with this plan
 ```
 
 ## Tips
