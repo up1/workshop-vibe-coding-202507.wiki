@@ -34,6 +34,12 @@ Tell Cursor to read more context
 Go through all files in Instructions and use them as context.
 ```
 
+Try to develop frontend
+```
+Develop frontend  all user stories 
+in folder  frontend
+```
+
 ## Tips
 * Keep Rules Specific
   * Separate frontend, backend, etc. Don’t cram everything into one file.
