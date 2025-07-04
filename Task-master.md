@@ -103,10 +103,16 @@ Create files in `.taskmaster/tasks`
 ## 4. Develop first task
 ```
 $task-master list
-$task-master set-status --id=1 --status=in-progress
 ```
 
 Start task001
 ```
 procees on task 001
+```
+* Review and revise
+* Approve 
+* Next step
+
+```
+$task-master list
 ```
