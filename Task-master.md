@@ -65,3 +65,8 @@ Create files in `.taskmaster/tasks`
 $task-master list
 $task-master set-status --id=1 --status=in-progress
 ```
+
+Start task001
+```
+procees on task 001
+```
