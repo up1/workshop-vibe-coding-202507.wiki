@@ -36,6 +36,12 @@ Project structure
 ```
 
 
+Initial task master in Cursor
+```
+Initialize taskmaster-ai in my project
+```
+
+
 ## 2. Create PRD for your project
 
 File `prd.txt`
