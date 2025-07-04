@@ -48,3 +48,14 @@ $task-master parse-prd .taskmaster/docs/prd.txt
 ```
 
 Generate tasks in file `tasks.json`
+
+List of task
+```
+$task-master list
+```
+
+Generate task files
+```
+$task-master generate
+```
+Create files in `.taskmaster/tasks`
