@@ -40,6 +40,46 @@ Project structure
 
 File `prd.txt`
 ```
+# บันทึกรายรับรายจ่ายจาก file slip ของ mobile banking
+
+## Introduction
+A cross-platform web application that allows users to upload file slips from mobile banking apps and automatically extract income or expense data using OpenAI's API. It simplifies the process of financial tracking by removing the need for manual data entry.
+
+## Features
+- User registration and login
+- Slip upload and data extraction
+- Categorization of expenses
+- Income and expense tracking
+- Visual financial dashboards
+- Export data to CSV or Excel
+- Responsive UI for mobile and desktop
+
+## Functionalities
+- Use OpenAI API to extract transaction information from slip images or PDFs
+- Automatically categorize extracted entries (e.g. bills, food, salary)
+- Store transactions securely under user profiles
+- Allow users to manually edit categories and entries
+- Generate visual charts (monthly/annual spending, top expense categories)
+- Export full data set as CSV or Excel
+- Maintain secure authentication using JWT with encrypted storage
+
+## Goal of Building the Application
+To reduce the friction in personal financial management by leveraging AI-powered document parsing and offering simple but effective tools for users to track, understand, and control their finances.
+
+## Target Audience
+- Individuals with recurring banking transactions
+- Families with shared expenses
+- Small business owners needing lightweight accounting tools
+
+## Tech Stack
+- **Frontend**: ReactJS + Tailwind CSS
+- **Backend**: Node.js with Express
+- **Database**: PostgreSQL
+- **Build and Deploy**: Docker and docker compose
+- **APIs**: OpenAI API for slip data extraction
+- **Authentication**: JWT-based user sessions
+- **Analytics**: Chart.js or Recharts
+
 ```
 
 ## 3. Generate tasks and subtasks from PRD file
