@@ -151,3 +151,9 @@ procees task 01
 ```
 
 * validate, testing, run, fix and repeat !!
+
+## More !!
+* Create new project for backend and frontend by yourself
+* Generate UI from Figma file
+* Design API specification
+* Design test cases
