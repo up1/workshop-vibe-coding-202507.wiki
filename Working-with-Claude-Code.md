@@ -24,3 +24,12 @@ $npm install
 
 $npm run dev
 ```
+
+## 4. Develop with claude
+```
+$claude
+
+```
+
+List of commands
+* /init
