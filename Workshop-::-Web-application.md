@@ -11,6 +11,20 @@
 Initialize taskmaster-ai in my project
 ```
 
+Result
+```
+Great! I can see the initialization created a complete taskmaster-ai structure with templates, docs, and tasks directories.
+Now I need to help you create a Product Requirements Document (PRD) that will be used to automatically generate your initial tasks. I found an example PRD template that we can use as a guide.
+To create your PRD, I need to know more about your project. Could you please tell me:
+
+What type of project are you working on? (e.g., web app, mobile app, API, data analysis, etc.)
+What problem does your project solve? (Brief description of the main goal)
+Who is your target audience? (Who will use this?)
+What are the main features you want to build? (List the core functionality)
+Any specific technical requirements or constraints? (Preferred technologies, frameworks, etc.)
+Once you provide these details, I'll help you create a comprehensive PRD file and then use taskmaster-ai to automatically generate your initial tasks from it.
+```
+
 ## 2. Product Requirement Document (PRD)
 ```
 
