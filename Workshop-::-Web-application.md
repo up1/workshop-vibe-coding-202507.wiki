@@ -105,6 +105,7 @@ $task-master list
 ```
 
 ## 5. Create cursor's rules for backend and frontend
+* [Cursor directory](https://cursor.directory/)
 * In folder `.cursor/rules/`
 
 frontend.mdc
@@ -148,3 +149,5 @@ Project structure
 ```
 procees task 01
 ```
+
+* validate, testing, run, fix and repeat !!
