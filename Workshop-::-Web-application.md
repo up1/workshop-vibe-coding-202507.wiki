@@ -76,7 +76,7 @@ Web application สำหรับการสมัครสมาชิกใ�
 ## 3. Parse PRD file
 * Generate tasks from PRD file
 ```
-Can you parse my PRD with OpenAI's o4 ?
+Can you parse my PRD with OpenAI's o4-mini ?
 ```
 
 List of tasks
