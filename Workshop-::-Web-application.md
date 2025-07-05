@@ -4,6 +4,7 @@
   * [MCP Figma](https://cursor.directory/mcp?q=figma)
 * [Claude Task Master](https://github.com/eyaltoledano/claude-task-master)
   * AI-powered task-management
+* [Cursor IDE](https://cursor.com/)
 
 ## 1. Initial task master in project with Cursor
 ```
