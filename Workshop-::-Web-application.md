@@ -105,10 +105,23 @@ $task-master list
 ```
 
 ## 5. Create cursor's rules for backend and frontend
+* In folder `.cursor/rules/`
 
 frontend.mdc
 ```
+---
+description: Frontend with reactjs and tailwind css
+alwaysApply: false
+---
+Scope: **/*.tsx
 
+Rules:
+- Use functional components + React hooks (no class nonsense)
+- Stick to TypeScript strict mode (I’m a type nerd)
+- Use Tailwind CSS (it’s fast)
+
+Project structure
+- create in folder `./frontend`
 ```
 
 backend.mdc
