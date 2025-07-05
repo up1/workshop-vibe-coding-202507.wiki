@@ -157,3 +157,4 @@ procees task 01
 * Generate UI from Figma file
 * Design API specification
 * Design test cases
+* Add API document with OpenAPI/Swagger
