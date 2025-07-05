@@ -15,3 +15,12 @@ $claude
 
 ```
 ```
+
+## 3. Create project with [Vite](https://vite.dev/)
+```
+$npm create vite@latest web -- --template vue
+$cd web
+$npm install
+
+$npm run dev
+```
