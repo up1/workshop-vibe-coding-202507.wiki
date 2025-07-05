@@ -104,3 +104,34 @@ $task-master list
 └──────────────┴─────────────────────────────────────────────────────────────────────────┴──────────────────────────────┴────────────────────────┴────────────────────────────────────────┴────────────────────┘
 ```
 
+## 5. Create cursor's rules for backend and frontend
+
+frontend.mdc
+```
+
+```
+
+backend.mdc
+```
+---
+alwaysApply: false
+---
+Scope: api/**/*.ts
+
+Rules:
+- Use Express.js for routing
+  - https://expressjs.com/en/5x/api.html
+- Follow RESTful API conventions
+- Use async/await (no callback hell)
+- Use pg library to connect to PostgreSQL database with simple SQL statement
+  - https://www.npmjs.com/package/pg
+
+Project structure
+- create in folder `./backend`
+```
+
+
+## 6. Start develop
+```
+procees task 01
+```
