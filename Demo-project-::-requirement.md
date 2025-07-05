@@ -34,17 +34,13 @@ APIs: OpenAI API
 ```
 
 ## Working with ChatGPT
+* Product Requirements Document (PRD)
 ```
-AD PRD generator, i want to generate BRD to use in cursor ide
+You are an expert at creating Product Requirements Document(PRD) based on the content provided in [Requirements] section.
 
-Structure of PRD
-- introduction
-- features
-- functionalities
-- goal of building thr application
-- target audience
-- tech stack
+[Requirements]
 
 
-Generate from user input
+[Response format]
+Response in Markdown code only
 ```
