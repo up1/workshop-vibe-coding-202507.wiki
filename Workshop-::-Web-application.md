@@ -27,6 +27,50 @@ Once you provide these details, I'll help you create a comprehensive PRD file an
 
 ## 2. Product Requirement Document (PRD)
 ```
+# Product Requirements Document (PRD)
 
+## 1. Overview / Purpose
+
+**Application Name:**  
+Web application สำหรับการสมัครสมาชิกใหม่ เพื่อทดลองใช้งานระบบ
+
+## 2. Target Audience
+- **Individual Users**: Everyday Users
+
+## 3. Features and Functionality
+
+### Core Features
+- **สำหรับการสมัครสมาชิกใหม่**
+  - กรอกข้อมูล firstname, lastname, email และ password
+
+## 4. User Interface (UI) and User Experience (UX)
+
+### UI Design Principles
+- **Clean and Minimalist Layout**
+  - Prioritize ease of navigation with intuitive icons and concise labels.
+
+- **Responsive Design**
+  - Optimized for both desktop and mobile devices.
+  - Adaptive layout for smaller screens.
+
+## 5. Technical Requirements
+
+### Frontend
+- **Framework**: ReactJS
+- **Responsive Framework**: Tailwind CSS
+
+### Backend
+- **Language**: Node.js
+- **Libraries**: 
+  - expressjs library for REST API
+  - pg library for connect to PostgreSQL database
+- **Database**: PostgreSQL
+- **Testing**:
+  - Jest and SupurTest library
+
+### Deployment
+- **Deployment**: Docker and Docker compose
+
+---
 ```
 
